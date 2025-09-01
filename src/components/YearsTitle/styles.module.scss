@@ -1,0 +1,37 @@
+.years-title {
+  --text-size: 200px;
+
+  align-self: center;
+  margin-top: 96px;
+
+  @media screen and (max-width: 1440px) {
+    --text-size: 160px;
+  }
+
+  @media screen and (max-width: 1080px) {
+    --text-size: 120px;
+  }
+
+  @media screen and (max-width: 768px) {
+    --text-size: 56px;
+    margin-top: 56px;
+  }
+
+  &_year {
+    &_start {
+      color: rgba(56, 119, 238, 1);
+      font-weight: bold;
+      font-size: var(--text-size);
+      line-height: calc(160 / 200 * var(--text-size));
+      letter-spacing: -0.02em;
+    }
+
+    &_end {
+      color: rgba(241, 120, 182, 1);
+      font-weight: bold;
+      font-size: var(--text-size);
+      line-height: calc(160 / 200 * var(--text-size));
+      letter-spacing: -0.02em;
+    }
+  }
+}

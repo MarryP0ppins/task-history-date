@@ -1,0 +1,30 @@
+.navigation-button {
+  --next-button-size: 40px;
+  position: absolute;
+  top: calc(50% - var(--next-button-size) / 2);
+  z-index: 10;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: var(--next-button-size);
+  height: var(--next-button-size);
+  border-radius: 50%;
+  box-shadow: 0 0 15px 0 rgba(59, 119, 238, 0.2);
+  background-color: white;
+  cursor: pointer;
+  user-select: none;
+
+  @media screen and (max-width: 768px) {
+    display: none;
+  }
+
+  &_direction {
+    &_next {
+      right: 40px;
+    }
+
+    &_prev {
+      left: 40px;
+    }
+  }
+}

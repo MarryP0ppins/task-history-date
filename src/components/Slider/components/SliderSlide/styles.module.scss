@@ -1,0 +1,38 @@
+.slider-slide {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 320px;
+  cursor: grab;
+
+  @media screen and (max-width: 768px) {
+    width: 166px;
+
+    &_isNotActive {
+      opacity: 0.4;
+    }
+  }
+
+  &-title {
+    margin: 0;
+    color: rgba(56, 119, 238, 1);
+    font-family: 'BebasNeue', sans-serif;
+    font-weight: 400;
+    font-size: 25px;
+    line-height: 1.2;
+
+    @media screen and (max-width: 768px) {
+      font-size: 16px;
+    }
+  }
+
+  &-text {
+    margin: 0;
+    color: rgba(66, 86, 122, 1);
+
+    @media screen and (max-width: 768px) {
+      font-size: 14px;
+      line-height: 1.45;
+    }
+  }
+}

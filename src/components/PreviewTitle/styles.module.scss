@@ -1,0 +1,30 @@
+.preview-title {
+  position: relative;
+  margin: 0;
+  padding-left: 80px;
+  color: rgba(66, 86, 122, 1);
+  font-family: 'PT Sans', sans-serif;
+  font-weight: bold;
+  font-size: 56px;
+  line-height: 1.2;
+
+  @media screen and (max-width: 768px) {
+    padding: 0;
+    font-size: 20px;
+  }
+
+  &::before {
+    --preview-title-before-height: 120px;
+    content: '';
+    position: absolute;
+    top: calc(50% - var(--preview-title-before-height) / 2);
+    left: 0;
+    width: 5px;
+    height: var(--preview-title-before-height);
+    background: linear-gradient(to bottom, #3877ee 0%, #ef5da8 100%);
+
+    @media screen and (max-width: 768px) {
+      display: none;
+    }
+  }
+}

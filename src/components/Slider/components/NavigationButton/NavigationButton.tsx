@@ -13,7 +13,7 @@ type NavigationButtonProps = {
 };
 export const NavigationButton: FC<NavigationButtonProps> = ({ direction }) => {
   const swiper = useSwiper();
-  const [, setIsHidden] = useState(
+  const [isHidden, setIsHidden] = useState(
     direction === 'next' ? swiper?.isEnd : swiper?.isBeginning
   );
 
@@ -37,9 +37,9 @@ export const NavigationButton: FC<NavigationButtonProps> = ({ direction }) => {
     }
   }, [direction, swiper]);
 
-  // if (isHidden) {
-  //   return null;
-  // }
+  if (isHidden) {
+    return null;
+  }
 
   return (
     <div className={CnNavigationButton({ direction })} onClick={handleClick}>
